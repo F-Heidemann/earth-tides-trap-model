@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+figures/
+scan_*/
+!reference_outputs/scan_*/
